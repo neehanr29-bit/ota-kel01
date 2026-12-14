@@ -1,0 +1,17 @@
+{
+  "board": "esp32",
+  "latest": {
+    "version": "1.3.1",
+    "url": "https://neehanr29-bit.github.io/ota-kel01/kel01/fw-esp32-1.3.1.bin",
+    "md5": "c03a4a9b3c0fed78cbb756a56d3ab68e",
+    "sha256": "ca1cab48a473917fc9c3dda8e3ab2a31beaef18d030a59c2bf168269bbdeb492",
+    "size": 1126144
+  },
+  "stable": {
+    "version": "1.3.1",
+    "url": "https://neehanr29-bit.github.io/ota-kel01/kel01/fw-esp32-1.3.1.bin",
+    "md5": "c03a4a9b3c0fed78cbb756a56d3ab68e",
+    "sha256": "ca1cab48a473917fc9c3dda8e3ab2a31beaef18d030a59c2bf168269bbdeb492",
+    "size": 1126144
+  }
+}
